@@ -1,0 +1,11 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "jupiter.incident.remake",
+  "name": "Jupiter Incident Remake",
+  "version": "v1.0.0",
+  "developer": "Jupiter Incident Team",
+  "description": "Jupiter-themed Geometry Dash mod menu prototype."
+}
